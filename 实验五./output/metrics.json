@@ -1,0 +1,21 @@
+{
+  "spark_version": "3.5.3",
+  "raw_ratings": 100836,
+  "clean_ratings": 100836,
+  "removed_ratings": 0,
+  "users": 610,
+  "movies": 9742,
+  "rated_movies": 9724,
+  "average_rating": 3.501556983616962,
+  "train_rows": 70801,
+  "validation_rows": 15055,
+  "test_rows": 14980,
+  "test_evaluated_rows": 14435,
+  "test_coverage": 0.9636181575433912,
+  "best_params": {
+    "rank": 20,
+    "regParam": 0.1
+  },
+  "als_test_rmse": 0.8836786740045098,
+  "baseline_test_rmse": 1.0485955305497252
+}
